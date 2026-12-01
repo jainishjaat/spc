@@ -1,0 +1,32 @@
+#include <stdio.h>
+int main()
+{
+    int a[100], n, i;
+    int largest, second;
+
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    largest = a[0];
+    second = -1;
+
+    for(i = 1; i < n; i++)
+    {
+        if(a[i] > largest)
+        {
+            second = largest;
+            largest = a[i];
+        }
+        else if(a[i] < largest &&
+                (second == -1 || a[i] > second))
+        {
+            second = a[i];
+        }
+    }
+
+    printf("%d", second);
+
+    return 0;
+}
