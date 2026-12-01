@@ -1,2 +1,0 @@
-# spc
-spc programs
