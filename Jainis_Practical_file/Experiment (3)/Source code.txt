@@ -1,0 +1,15 @@
+#include <stdio.h>
+#define PI            3.14159
+#define SQUARE(x)     ((x) * (x))
+#define MAX_STUDENTS  50
+int main(void)
+{
+    float radius = 2.5f;
+    float area = PI * SQUARE(radius);
+    printf("Maximum students : %d\n", MAX_STUDENTS);
+    printf("Area of circle   : %.2f\n", area);
+    /* This comment is removed by the preprocessor
+       and has no effect on the output. */
+    return 0;
+}
+
