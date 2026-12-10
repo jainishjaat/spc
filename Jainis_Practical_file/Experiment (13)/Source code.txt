@@ -1,0 +1,19 @@
+#include <stdio.h>
+int main(void)
+{
+    int num, temp, digit, digits = 0, reverse = 0;
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+    if (num < 0)
+        num = -num;                 /* work with the absolute value */
+    temp = num;
+    while (temp != 0) {
+        digit    = temp % 10;               /* last digit */
+        reverse  = reverse * 10 + digit;    /* build reversed number */
+        temp    /= 10;                      /* remove last digit */
+        digits++;
+    }
+    printf("Number of digits : %d\n", digits);
+    printf("Reverse of number: %d\n", reverse);
+    return 0;
+}
