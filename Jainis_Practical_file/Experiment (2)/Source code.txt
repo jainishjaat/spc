@@ -1,0 +1,7 @@
+#include <stdio.h>
+// Single-line comment: ignored by the compiler
+int main(void)
+{
+    printf("Hello, C!\n");   /* prints the message on screen */
+    return 0;                /* 0 means the program ended successfully */
+}
