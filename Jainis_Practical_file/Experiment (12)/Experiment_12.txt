@@ -1,0 +1,14 @@
+Experiment No. 12
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program to check a number is Armstrong or not using for loop.
+
+DESCRIPTION
+An Armstrong number equals the sum of its digits, each raised to the power of
+the number of digits. For example, 153 = 1^3 + 5^3 + 3^3. The program uses one
+for loop to count the digits and a second for loop to extract each digit with %
+10 and / 10, raising it to the required power by repeated multiplication.

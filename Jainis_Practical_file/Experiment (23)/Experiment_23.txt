@@ -1,0 +1,14 @@
+Experiment No. 23
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Practice: while an array of integers is given, find all duplicates in the array.
+
+DESCRIPTION
+A duplicate is a value that occurs more than once. Each element is compared with
+the others using nested loops. To print every duplicate only once, an element is
+reported only at its first occurrence, and only when it appears again later in
+the array.

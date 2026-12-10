@@ -1,0 +1,20 @@
+Experiment No. 5
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Declare variables of different types (int, float, char) and constants. Assign
+values and print them. Experiment with naming conventions and scope.
+
+DESCRIPTION
+A variable is a named memory location and a constant is a value that does not
+change. Names may contain letters, digits and underscores, must not begin with a
+digit, must not be a keyword, and are case-sensitive. Scope defines where a
+variable can be used: a global variable is declared outside all functions and is
+visible throughout the file, while a local variable exists only inside its
+function or block and hides an outer variable of the same name. The const
+qualifier creates a read-only variable, and #define creates a constant before
+compilation. Consistent naming (such as snake_case or camelCase) keeps code
+readable.

@@ -1,0 +1,16 @@
+Experiment No. 4
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a C program to take user input of name, age, and marks in three subjects.
+Print the details in a formatted way.
+
+DESCRIPTION
+scanf() reads formatted input using format specifiers (%d for int, %f for float,
+%s for strings) and the address operator & to store values in variables.
+printf() prints formatted output using field widths and precision, such as %-8d
+(left-aligned in 8 columns) and %.2f (two decimal places). The %49s specifier
+limits input to 49 characters so the name array is not overflowed.

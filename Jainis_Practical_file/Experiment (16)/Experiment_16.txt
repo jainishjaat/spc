@@ -1,0 +1,16 @@
+Experiment No. 16
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a program to print the following patterns: a) * / * * / * * * ... (six
+rows) b) right-aligned star triangle of six rows
+
+DESCRIPTION
+Patterns are printed with nested loops: the outer loop controls the row and the
+inner loop prints the required spaces or stars. In pattern (a), row i prints i
+stars. In pattern (b), each row first prints (rows - i) blank columns and then i
+stars, which gives a right-aligned triangle. Each blank column is two spaces
+wide, to match the width of "* ".

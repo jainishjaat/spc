@@ -1,0 +1,18 @@
+Experiment No. 7
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+DESCRIPTION
+Operators are symbols that perform operations on values. Arithmetic operators
+(+, -, *, /, %) work on numbers, and integer division truncates the fraction.
+Relational operators return 1 for true and 0 for false. Logical operators (&&,
+||, !) combine conditions. Assignment operators such as += set and update a
+variable in one step. The ++ and -- operators change a value by 1; the postfix
+form uses the old value and the prefix form uses the new value. Bitwise
+operators (&, |, ^, ~, <<, >>) work on individual bits.

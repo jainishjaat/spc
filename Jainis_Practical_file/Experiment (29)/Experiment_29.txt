@@ -1,0 +1,15 @@
+Experiment No. 29
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Implement in C to store the information of five employees using both concepts
+i.e. array of structure and array within structure.
+
+DESCRIPTION
+An array of structures holds several records of the same type. A structure may
+also contain an array as a member: here salary[] is an array inside each
+employee record. Nested loops process both levels, the outer loop over employees
+and the inner loop over the monthly salaries.

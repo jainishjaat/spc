@@ -1,0 +1,13 @@
+Experiment No. 24
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays
+
+DESCRIPTION
+Matrix multiplication of A (r1 x c1) and B (r2 x c2) is possible only when c1
+equals r2, and the result has size r1 x c2. Each element P[i][j] is the sum of
+A[i][k] * B[k][j] for all k, computed with three nested loops.

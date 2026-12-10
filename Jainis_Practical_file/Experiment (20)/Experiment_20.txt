@@ -1,0 +1,15 @@
+Experiment No. 20
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write user-defined functions for (a) calculating factorial, (b) checking prime
+number, and (c) swapping two numbers.
+
+DESCRIPTION
+Functions can receive arguments by value (a copy is passed) or by reference (the
+address is passed through a pointer, so the caller's variable changes).
+factorial(n) computes n x (n-1) x ... x 1 with 0! = 1. swap() uses pointers to
+exchange the values of two variables, demonstrating call by reference.

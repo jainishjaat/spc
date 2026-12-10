@@ -1,0 +1,16 @@
+Experiment No. 3
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a program using macros and preprocessor directives. Use #define to create
+constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+DESCRIPTION
+The preprocessor processes lines beginning with # before compilation. #include
+<stdio.h> copies the standard input/output declarations (printf, scanf) into the
+program. #define creates a symbolic constant or a macro: MAX_STUDENTS is
+replaced by its value wherever it appears, and SQUARE(x) is expanded in place.
+Comments are removed during preprocessing, so they have no effect on the output.

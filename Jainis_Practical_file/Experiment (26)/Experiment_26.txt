@@ -1,0 +1,15 @@
+Experiment No. 26
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Implement a structure for student details. Store multiple students in an array
+and display their information.
+
+DESCRIPTION
+A structure (struct) groups related variables of different types into one user-
+defined type. Members are accessed with the dot operator (s.name). An array of
+structures stores records of several students, and each member is accessed as
+s[i].member.

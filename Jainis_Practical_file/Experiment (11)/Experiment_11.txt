@@ -1,0 +1,14 @@
+Experiment No. 11
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program using while loop to print the sum of first n natural numbers.
+
+DESCRIPTION
+A while loop checks its condition before every iteration and keeps repeating
+while the condition is true. The sum of the first n natural numbers is 1 + 2 +
+... + n, which the loop computes by adding a counter to a running total on each
+pass. The result can be checked with the formula n(n+1)/2.

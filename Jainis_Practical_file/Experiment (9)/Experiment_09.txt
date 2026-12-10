@@ -1,0 +1,16 @@
+Experiment No. 9
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a program to evaluate each of the following equations. (i) V = u + at.
+(ii) S = ut + 1/2at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+DESCRIPTION
+Formulas are evaluated by reading the inputs into variables and applying the
+expression in C. The sqrt() function from math.h computes a square root. If the
+linker reports an undefined reference to sqrt, add the math library (-lm) in the
+Code::Blocks linker settings. Parentheses control the order of evaluation, and
+the f suffix marks a float constant.

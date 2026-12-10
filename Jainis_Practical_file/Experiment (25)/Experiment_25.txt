@@ -1,0 +1,12 @@
+Experiment No. 25
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Use array concept to find transpose of a Matrix
+
+DESCRIPTION
+The transpose of a matrix swaps its rows and columns, so element A[i][j] is
+placed at T[j][i]. An r x c matrix becomes a c x r matrix.

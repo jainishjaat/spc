@@ -1,0 +1,21 @@
+Experiment No. 1
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first
+"Hello, World!" program. Understand program structure, preprocessors, and
+compilation flow.
+
+DESCRIPTION
+A compiler translates C source code into an executable program. GCC (GNU
+Compiler Collection) is the compiler used here, and Code::Blocks is an IDE that
+uses MinGW (which includes GCC) on Windows. Setup: install the Code::Blocks
+version with MinGW, go to Settings -> Compiler and select GNU GCC Compiler as
+default, create a Console Application project in C, write the code in main.c,
+then press Build and Run. A C program uses preprocessor directives such as
+#include <stdio.h>, starts execution at the main() function, and ends each
+statement with a semicolon. The compilation flow is: preprocessing, compilation
+to assembly, assembly to object code, and linking into an executable.

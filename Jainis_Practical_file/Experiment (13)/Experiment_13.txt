@@ -1,0 +1,15 @@
+Experiment No. 13
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program to count the digits in a number and then print the reverse of
+the number also.
+
+DESCRIPTION
+The digits of an integer are extracted using % 10 (gives the last digit) and /
+10 (removes the last digit). The same loop counts the digits and builds the
+reversed number with reverse = reverse * 10 + digit. Leading zeros are lost in
+the reversed value, so 1200 reverses to 21.

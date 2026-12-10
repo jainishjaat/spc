@@ -1,0 +1,16 @@
+Experiment No. 15
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write the following programs using switch case statement: (i) To check that an
+input alphabet is vowel or consonant (ii) To check whether a number is positive,
+negative or zero
+
+DESCRIPTION
+A switch statement works with char and int values. A vowel is one of a, e, i, o,
+u in either case; any other letter is a consonant. The sign of a number is found
+by comparing it with zero, which gives 1 (positive), -1 (negative) or 0 (zero);
+this value is then used as the switch expression. Every case ends with break.

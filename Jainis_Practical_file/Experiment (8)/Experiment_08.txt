@@ -1,0 +1,17 @@
+Experiment No. 8
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a program using ternary operator to find the maximum of three numbers.
+Perform type casting between int, float, and char types.
+
+DESCRIPTION
+The conditional (ternary) operator has the form condition ? value1 : value2 and
+is a short form of if-else; nesting it finds the maximum of three numbers. Type
+casting converts a value to another type using (type) expression. Integer
+division truncates the fraction, so casting one operand to float gives a precise
+result. Characters are stored as ASCII integers, so casting between char and int
+gives the character code.

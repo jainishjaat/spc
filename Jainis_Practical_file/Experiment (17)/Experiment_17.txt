@@ -1,0 +1,14 @@
+Experiment No. 17
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write the program to print the following pattern: 1 2 3 4 5 6 / 2 4 6 8 10 12 /
+... / 6 12 18 24 30 36
+
+DESCRIPTION
+Nested for loops generate a multiplication table. The outer loop selects the row
+i, the inner loop selects the column j, and each cell prints i * j. The field
+width %4d keeps all columns aligned, even when values have two digits.

@@ -1,0 +1,16 @@
+Experiment No. 30
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a menu driven program to show the use of in-built string functions like
+strlen, strcat, strcpy, strcmp, strrev etc.
+
+DESCRIPTION
+The string.h library provides strlen (length of a string), strcpy (copy), strcat
+(concatenate) and strcmp (compare; returns 0 when strings are equal). Every C
+string ends with the null character '\0'. strrev is not part of standard C, so
+the reversal is written as a separate function. The menu is repeated with a do-
+while loop and the chosen action is selected with switch-case.

@@ -1,0 +1,18 @@
+Experiment No. 22
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program to store marks of students in an array, calculate total,
+average, and find highest/lowest marks. Also implement a 2D array for matrix
+addition.
+
+DESCRIPTION
+An array stores elements of the same type in contiguous memory, indexed from 0.
+A single loop over the marks array computes the total, the average (total
+divided by count, cast to float) and the highest and lowest values. A two-
+dimensional array represents a table with rows and columns. Matrix addition adds
+corresponding elements, so both matrices must have the same number of rows and
+columns.

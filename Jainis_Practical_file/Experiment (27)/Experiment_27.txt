@@ -1,0 +1,14 @@
+Experiment No. 27
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program to add two distances in inch & feet using the concept of
+structures.
+
+DESCRIPTION
+A structure can hold a distance as feet and inches. A function receives two
+structures, adds the feet and inches separately, and returns the result. Since
+12 inches make 1 foot, any extra inches are converted into feet.

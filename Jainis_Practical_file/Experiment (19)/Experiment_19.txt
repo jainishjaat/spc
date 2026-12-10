@@ -1,0 +1,14 @@
+Experiment No. 19
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+DESCRIPTION
+A user-defined function groups code for reuse; it receives arguments and returns
+a value. A number is prime if it is greater than 1 and has no divisor other than
+1 and itself. It is enough to test divisors only up to the square root of the
+number, which is written as i * i <= n in the loop.

@@ -1,0 +1,17 @@
+Experiment No. 6
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Write a program to demonstrate different data types and type modifiers. Print
+sizes using sizeof() and perform sample arithmetic operations.
+
+DESCRIPTION
+C provides basic types char, int, float and double. Type modifiers such as
+short, long, long long, signed and unsigned change the range and size of these
+types. The sizeof operator returns the size in bytes of a type or variable as a
+value of type size_t, printed with %zu. Sizes depend on the compiler and
+platform, so the sizes you see may differ from the ones shown in the output of
+other systems.

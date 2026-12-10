@@ -1,0 +1,16 @@
+Experiment No. 10
+Fundamentals of C Programming (24CSE0106)
+
+Name: Jainis
+Roll No: 2610990859
+
+AIM
+Create a program that calculates grades based on marks using if-else and else-if
+ladder. Implement a switch-case for displaying grade remarks.
+
+DESCRIPTION
+An if-else ladder tests conditions in order and executes the first branch that
+is true. A switch statement compares one expression with constant case labels;
+break prevents execution from falling into the next case, and default handles
+any value that matches no case. Grade rules used: 90 and above is A, 75 to 89 is
+B, 60 to 74 is C, 40 to 59 is D, and below 40 is F.
