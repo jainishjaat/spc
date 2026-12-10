@@ -1,0 +1,24 @@
+#include <stdio.h>
+#define TAX_RATE 0.18            /* constant created with #define */
+int college_code = 2024;         /* global variable (file scope) */
+void show_global(void)
+{
+    printf("Global college_code (seen in function): %d\n", college_code);
+}
+int main(void)
+{
+    int   age   = 20;            /* local variable */
+    float price = 499.50f;
+    char  grade = 'A';
+    const float DISCOUNT = 10.0f;  /* constant variable */
+    printf("age=%d  price=%.2f  grade=%c\n", age, price, grade);
+    printf("Price with tax : %.2f\n", price + price * TAX_RATE);
+    printf("Discount       : %.1f%%\n", DISCOUNT);
+    {
+        int age = 35;            /* block scope: hides the outer age */
+        printf("Inner block age: %d\n", age);
+    }
+    printf("Outer age after block: %d\n", age);
+    show_global();
+    return 0;
+}
