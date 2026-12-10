@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main(void)
+{
+    int a, b, c, max;
+    printf("Enter three integers: ");
+    scanf("%d %d %d", &a, &b, &c);
+    max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+    printf("Maximum of %d, %d, %d is %d\n", a, b, c, max);
+    int   i = 7, j = 2;
+    float r1 = i / j;            /* integer division: 3, then converted */
+    float r2 = (float)i / j;     /* float division: 3.5 */
+    char  ch = 'A';
+    int   code = (int)ch;        /* char to int: 65 */
+    printf("i/j = %.2f, (float)i/j = %.2f\n", r1, r2);
+    printf("(int)'A' = %d, (char)98 = %c\n", code, (char)98);
+    printf("(int)3.99 = %d\n", (int)3.99);
+    return 0;
+}
